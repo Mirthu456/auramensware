@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "aura-menswear",
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}

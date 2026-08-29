@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA MENSWEAR — Luxury Streetwear, Polos, Hoodies & Drops | auramensware.com</title>
+  <meta name="description" content="Discover premium Men's fashion at AURA MENSWEAR (auramensware.com). Engineered heavyweight cotton, Supima tees, boxy drop shoulder fits, French Terry hoodies and tailored polo knits." />
+  <link rel="canonical" href="https://auramensware.com/" />
+  
+  <!-- Open Graph / Social Sharing Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://auramensware.com/" />
+  <meta property="og:title" content="AURA MENSWEAR — Modern Luxury Streetwear" />
+  <meta property="og:description" content="Premium heavyweight cotton, Supima tees, boxy drop shoulders, and French Terry hoodies." />
+  <meta property="og:image" content="https://auramensware.com/assets/images/hero-banner.jpg" />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <div>
+        <span class="announcement-tag">🔥 FLASH DROP:</span>
+        Use code <strong style="color:var(--color-primary); letter-spacing:0.05em;">AURA20</strong> for 20% OFF | Free Express Delivery over $100
+      </div>
+      <div class="announcement-links">
+        <a href="#shop" onclick="navigateTo('shop')">New Arrivals</a>
+        <a href="#lookbook" onclick="navigateTo('home'); setTimeout(() => document.getElementById('lookbook-section')?.scrollIntoView({behavior:'smooth'}), 100)">Lookbook 2026</a>
+        <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size Guide</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar">
+        <!-- Logo -->
+        <a href="#home" class="brand-logo" onclick="navigateTo('home')">
+          <div style="width:34px; height:34px; background:var(--color-dark); border-radius:8px; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:900; font-size:1.1rem; border:2px solid var(--color-primary);">A</div>
+          <span class="brand-logo-text">AURA<span>.</span></span>
+          <span class="brand-tag">MENSWEAR</span>
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active" data-view="home" onclick="navigateTo('home')">Home</a></li>
+          <li><a href="#shop" class="nav-link" data-view="shop" onclick="navigateTo('shop')">All Collections</a></li>
+          <li><a href="#shop-polo" class="nav-link" onclick="navigateTo('shop', {category: 'polo'})">Polo Shirts</a></li>
+          <li><a href="#shop-hoodies" class="nav-link" onclick="navigateTo('shop', {category: 'hoodies'})">Hoodies</a></li>
+          <li><a href="#shop-roundneck" class="nav-link" onclick="navigateTo('shop', {category: 'round-neck'})">Round Neck</a></li>
+          <li><a href="#shop-dropshoulder" class="nav-link" onclick="navigateTo('shop', {category: 'drop-shoulder'})">Drop Shoulder</a></li>
+        </ul>
+
+        <!-- Right Header Actions -->
+        <div class="nav-actions">
+          <button class="action-btn" id="globalSearchBtn" title="Search Catalog">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+          <button class="action-btn" id="wishlistHeaderBtn" onclick="navigateTo('shop')" title="Wishlist">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            <span class="badge-count" id="wishlistCountBadge">0</span>
+          </button>
+          <button class="action-btn action-btn-primary" id="cartDrawerBtn" title="Shopping Bag">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            <span class="badge-count" id="headerCartCount">0</span>
+          </button>
+          <button class="action-btn mobile-nav-toggle" id="mobileNavToggle">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       PAGE VIEWS
+       ========================================================================= -->
+
+  <!-- 1. HOME VIEW -->
+  <main id="view-home" class="page-view">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg-glow"></div>
+      <div class="container hero-grid">
+        <!-- Left Content -->
+        <div class="hero-content">
+          <div class="hero-badge-wrap">
+            <span class="pill">SS/26 DROP</span>
+            <span>Architectural Men's Streetwear</span>
+          </div>
+          <h1 class="hero-title">
+            REDEFINING <span class="highlight">MODERN</span> MENSWEAR.
+          </h1>
+          <p class="hero-subtitle">
+            Engineered heavyweight textiles, precision drop-shoulder cuts, and refined luxury polo knits. Built for structure, comfort, and uncompromising attitude.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" onclick="navigateTo('shop')">
+              Shop The New Drop
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn btn-white btn-lg" onclick="document.getElementById('categories-section')?.scrollIntoView({behavior:'smooth'})">
+              Explore Categories
+            </button>
+          </div>
+
+          <!-- Hero Metrics -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h4>480<span>GSM</span></h4>
+              <p>Heavyweight Fleece</p>
+            </div>
+            <div class="stat-item">
+              <h4>100%</h4>
+              <p>Organic Supima Cotton</p>
+            </div>
+            <div class="stat-item">
+              <h4>4.9<span>★</span></h4>
+              <p>Over 10k+ Reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Image with Floating Badges -->
+        <div class="hero-image-wrapper">
+          <div class="hero-image-card">
+            <img src="assets/images/hero-banner.jpg" alt="AURA Menswear Hero Model" />
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-badge floating-badge-1">
+            <div class="icon-circle">⚡</div>
+            <div>
+              <h5>Limited Season Drop</h5>
+              <p>Selling out rapidly in S & M</p>
+            </div>
+          </div>
+
+          <div class="floating-badge floating-badge-2">
+            <div class="icon-circle">💎</div>
+            <div>
+              <h5>Pre-Shrunk 240 GSM</h5>
+              <p>Collar Guaranteed Never To Sag</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Propositions Strip -->
+    <section class="feature-strip">
+      <div class="container feature-grid">
+        <div class="feature-box">
+          <div class="feature-icon-wrap">🚚</div>
+          <div>
+            <h4>Free Global Shipping</h4>
+            <p>On all orders over $100 with tracked delivery</p>
+          </div>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">🛡️</div>
+          <div>
+            <h4>30-Day Returns</h4>
+            <p>Effortless exchanges & full refund guarantee</p>
+          </div>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">🧵</div>
+          <div>
+            <h4>Heavyweight Fabrics</h4>
+            <p>Premium 240-480 GSM dense organic cottons</p>
+          </div>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">🔒</div>
+          <div>
+            <h4>Secure Payments</h4>
+            <p>256-bit encrypted checkout via Stripe & Cards</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Showcase -->
+    <section class="categories-section" id="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Curated Taxonomies</span>
+          <h2 class="section-title">SHOP BY CATEGORY</h2>
+          <p class="section-desc">From refined zip-collars to relaxed streetwear silhouettes, find your exact aesthetic.</p>
+        </div>
+
+        <div class="category-grid">
+          <!-- 1. Polo T-Shirts -->
+          <div class="category-card category-card-btn" data-category="polo">
+            <img src="assets/images/cat-polo.jpg" alt="Polo T-Shirts Category" class="category-card-img" />
+            <div class="category-overlay">
+              <span class="category-badge-pill">3 STYLES</span>
+              <h3 class="category-card-title">Polo T-Shirts</h3>
+              <p class="category-card-desc">Refined mercerized pique knits and aerodynamic zip-collar silhouettes.</p>
+              <span class="category-explore-btn">Explore Polos →</span>
+            </div>
+          </div>
+
+          <!-- 2. Hoodies -->
+          <div class="category-card category-card-btn" data-category="hoodies">
+            <img src="assets/images/cat-hoodie.jpg" alt="Hoodies Category" class="category-card-img" />
+            <div class="category-overlay">
+              <span class="category-badge-pill">480 GSM FLEECE</span>
+              <h3 class="category-card-title">Heavy Hoodies</h3>
+              <p class="category-card-desc">Structured double-layer hoods, boxy cuts & dual metal zip closures.</p>
+              <span class="category-explore-btn">Explore Hoodies →</span>
+            </div>
+          </div>
+
+          <!-- 3. Round Neck T-Shirts -->
+          <div class="category-card category-card-btn" data-category="round-neck">
+            <img src="assets/images/cat-roundneck.jpg" alt="Round Neck T-Shirts Category" class="category-card-img" />
+            <div class="category-overlay">
+              <span class="category-badge-pill">100% SUPIMA</span>
+              <h3 class="category-card-title">Round Neck Tees</h3>
+              <p class="category-card-desc">Anti-sag thick collar ribbing, dense 240 GSM weight, and silk touch.</p>
+              <span class="category-explore-btn">Explore Round Necks →</span>
+            </div>
+          </div>
+
+          <!-- 4. Drop Shoulder T-Shirts -->
+          <div class="category-card category-card-btn" data-category="drop-shoulder">
+            <img src="assets/images/cat-dropshoulder.jpg" alt="Drop Shoulder T-Shirts Category" class="category-card-img" />
+            <div class="category-overlay">
+              <span class="category-badge-pill">OVERSIZED BOXY</span>
+              <h3 class="category-card-title">Drop Shoulder Tees</h3>
+              <p class="category-card-desc">Signature relaxed shoulder drape, raw rolling hems & cyber prints.</p>
+              <span class="category-explore-btn">Explore Drop Shoulder →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products with Category Tabs -->
+    <section class="products-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Seasonal Highlights</span>
+          <h2 class="section-title">FEATURED GARMENTS</h2>
+          <p class="section-desc">Our most sought-after silhouettes in vibrant electric orange, obsidian black, and clean whites.</p>
+        </div>
+
+        <!-- Tab Filters -->
+        <div class="tab-nav">
+          <button class="tab-btn home-tab-btn active" data-tab="all">All Garments</button>
+          <button class="tab-btn home-tab-btn" data-tab="polo">Polo T-Shirts</button>
+          <button class="tab-btn home-tab-btn" data-tab="hoodies">Hoodies</button>
+          <button class="tab-btn home-tab-btn" data-tab="round-neck">Round Neck Tees</button>
+          <button class="tab-btn home-tab-btn" data-tab="drop-shoulder">Drop Shoulder</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-grid" id="featuredProductsGrid"></div>
+
+        <div style="text-align: center; margin-top: 3.5rem;">
+          <button class="btn btn-dark btn-lg" onclick="navigateTo('shop')">
+            View Complete Catalog (12 Styles) →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotional Flash Deal Spotlight -->
+    <section class="deal-section">
+      <div class="deal-bg-accent"></div>
+      <div class="container">
+        <div class="deal-card">
+          <div>
+            <span class="deal-badge">🔥 LIMITED FLASH DROP</span>
+            <h2 class="deal-title">
+              HEAVYWEIGHT FLEECE <br /><span>BOXY HOODIE</span>
+            </h2>
+            <p class="deal-desc">
+              Grab our signature 480 GSM double-layered French Terry streetwear hoodie in Blaze Orange at special drop pricing. Includes free express shipping!
+            </p>
+
+            <!-- Countdown Timer -->
+            <div class="countdown-wrap">
+              <div class="countdown-box">
+                <div class="countdown-num" id="dealHours">18</div>
+                <div class="countdown-label">Hours</div>
+              </div>
+              <div class="countdown-box">
+                <div class="countdown-num" id="dealMinutes">42</div>
+                <div class="countdown-label">Mins</div>
+              </div>
+              <div class="countdown-box">
+                <div class="countdown-num" id="dealSeconds">15</div>
+                <div class="countdown-label">Secs</div>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:1rem; align-items:center;">
+              <button class="btn btn-primary btn-lg" onclick="navigateTo('product-detail', {productId: 'prod-hoodie-1'})">
+                Claim Deal for $69.00 <span style="text-decoration:line-through; opacity:0.7; font-size:0.85rem; margin-left:0.3rem;">$85.00</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="deal-image-wrap">
+            <img src="assets/images/cat-hoodie.jpg" alt="Flash Deal Heavyweight Hoodie" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lookbook & Brand Story -->
+    <section class="lookbook-section" id="lookbook-section">
+      <div class="container lookbook-grid">
+        <div class="lookbook-visual">
+          <img src="assets/images/cat-dropshoulder.jpg" alt="AURA Lookbook 2026" />
+          <div class="hotspot-pin hotspot-pin-1" onclick="openQuickViewModal('prod-drop-1')" title="View Boxy Drop Shoulder Tee">+</div>
+          <div class="hotspot-pin hotspot-pin-2" onclick="openQuickViewModal('prod-polo-1')" title="View Classic Polo Knit">+</div>
+        </div>
+
+        <div class="lookbook-content">
+          <span class="section-subtitle">THE AURA MANIFESTO</span>
+          <h3>Form Meets Function in Every Seam.</h3>
+          <p>
+            We set out to eliminate the compromises in men’s everyday staples. Too many t-shirts lose their neckline shape after three washes; too many hoodies lack weight and presence.
+          </p>
+          <p>
+            By sourcing long-staple California Supima and custom-milling dense 480 GSM looped French Terry, our garments deliver structured silhouettes that enhance the male physique.
+          </p>
+
+          <div class="lookbook-features">
+            <div class="lb-feat-item">
+              <span class="lb-feat-icon">✓</span>
+              <div>
+                <h5>Anti-Sag Collar Tech</h5>
+                <p>1.2-inch ribbed collars reinforced with high-recovery elastane.</p>
+              </div>
+            </div>
+            <div class="lb-feat-item">
+              <span class="lb-feat-icon">✓</span>
+              <div>
+                <h5>Garment-Dyed Patina</h5>
+                <p>Vibrant electric orange & washed blacks that age gracefully.</p>
+              </div>
+            </div>
+            <div class="lb-feat-item">
+              <span class="lb-feat-icon">✓</span>
+              <div>
+                <h5>Architectural Boxy Cut</h5>
+                <p>Relaxed drop shoulders that fall cleanly over the deltoids.</p>
+              </div>
+            </div>
+            <div class="lb-feat-item">
+              <span class="lb-feat-icon">✓</span>
+              <div>
+                <h5>Eco-Conscious Milling</h5>
+                <p>100% organic cottons certified to GOTS global standards.</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn btn-outline-dark" onclick="navigateTo('shop')">Explore All 4 Categories</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers Showcase -->
+    <section class="products-section" style="background:#F8FAFC;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Customer Favorites</span>
+          <h2 class="section-title">TOP-RATED ESSENTIALS</h2>
+          <p class="section-desc">Discover the top pieces voted highest by our community of 25,000+ satisfied men.</p>
+        </div>
+
+        <div class="products-grid" id="bestSellersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Verified Customer Reviews -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Real Feedback</span>
+          <h2 class="section-title">COMMUNITY REPUTATION</h2>
+          <p class="section-desc">Read genuine reviews from verified buyers across the globe.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "The Heavyweight Boxy Hoodie is hands down the best quality piece I've bought in years. The hood actually stays up without folding flat. The blaze orange color is intense and premium."
+            </p>
+            <div class="review-author-wrap">
+              <div class="author-avatar">MV</div>
+              <div class="author-info">
+                <h5>Marcus Vance <span class="verified-icon">✓</span></h5>
+                <p>Verified Buyer • New York, USA</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "Bought three of the Supima Crewnecks. After 20 machine washes, the collar is as sharp as day one. Sizing is true to size and the fabric feels like silk."
+            </p>
+            <div class="review-author-wrap">
+              <div class="author-avatar">DR</div>
+              <div class="author-info">
+                <h5>Devon Reed <span class="verified-icon">✓</span></h5>
+                <p>Verified Buyer • London, UK</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">
+              "The Zip-Collar Polo in white with orange zipper detail gets me compliments everywhere I go. Perfect blend of smart casual and streetwear vibe."
+            </p>
+            <div class="review-author-wrap">
+              <div class="author-avatar">KS</div>
+              <div class="author-info">
+                <h5>Kai Sterling <span class="verified-icon">✓</span></h5>
+                <p>Verified Buyer • Toronto, CA</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <h2 class="newsletter-title">GET <span>$15 OFF</span> YOUR FIRST DROP</h2>
+            <p class="newsletter-desc">Join 40,000+ men receiving VIP early access to weekly limited garment drops and private sales.</p>
+          </div>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed! Check your inbox for code FIRST10');">
+            <input type="email" class="newsletter-input" placeholder="Enter your email address..." required />
+            <button type="submit" class="btn btn-primary">Join VIP Club</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 2. SHOP VIEW -->
+  <main id="view-shop" class="page-view" style="display:none;">
+    <div class="container shop-page-wrap">
+      <!-- Shop Header Banner -->
+      <div class="shop-banner">
+        <span class="badge badge-orange" style="margin-bottom:0.75rem;">ALL GARMENTS</span>
+        <h1>Men's Streetwear & Knits</h1>
+        <p>Explore our complete catalog of Polo shirts, heavyweight hoodies, round neck staples, and boxy drop shoulders.</p>
+      </div>
+
+      <div class="shop-layout">
+        <!-- Filter Sidebar -->
+        <aside class="filter-sidebar">
+          <div class="filter-header">
+            <h3>Filters</h3>
+            <button class="clear-filter-btn" id="clearFiltersBtn">Reset All</button>
+          </div>
+
+          <!-- Category Filter -->
+          <div class="filter-group">
+            <div class="filter-title">Category</div>
+            <ul class="filter-list">
+              <li>
+                <label class="filter-item-label">
+                  <div><input type="checkbox" class="shop-cat-filter" value="polo" checked /> Polo T-Shirts</div>
+                  <span class="filter-count">3</span>
+                </label>
+              </li>
+              <li>
+                <label class="filter-item-label">
+                  <div><input type="checkbox" class="shop-cat-filter" value="hoodies" checked /> Hoodies</div>
+                  <span class="filter-count">3</span>
+                </label>
+              </li>
+              <li>
+                <label class="filter-item-label">
+                  <div><input type="checkbox" class="shop-cat-filter" value="round-neck" checked /> Round Neck</div>
+                  <span class="filter-count">3</span>
+                </label>
+              </li>
+              <li>
+                <label class="filter-item-label">
+                  <div><input type="checkbox" class="shop-cat-filter" value="drop-shoulder" checked /> Drop Shoulder</div>
+                  <span class="filter-count">3</span>
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Price Range Slider -->
+          <div class="filter-group">
+            <div class="filter-title">Max Price</div>
+            <input type="range" min="25" max="100" step="5" value="100" class="price-range-slider" id="priceRangeSlider" />
+            <div class="price-range-values">
+              <span>$25</span>
+              <span id="priceRangeDisplay">$100</span>
+            </div>
+          </div>
+
+          <!-- Size Filter Pills -->
+          <div class="filter-group">
+            <div class="filter-title">Size</div>
+            <div class="size-pill-grid">
+              <div class="size-pill shop-size-pill" data-size="S">S</div>
+              <div class="size-pill shop-size-pill" data-size="M">M</div>
+              <div class="size-pill shop-size-pill" data-size="L">L</div>
+              <div class="size-pill shop-size-pill" data-size="XL">XL</div>
+              <div class="size-pill shop-size-pill" data-size="XXL">XXL</div>
+            </div>
+          </div>
+
+          <!-- Color Swatch Filter -->
+          <div class="filter-group">
+            <div class="filter-title">Color Palette</div>
+            <div class="color-swatch-grid">
+              <button class="color-swatch-btn shop-color-btn" style="background:#111111;" data-color="black" title="Black"></button>
+              <button class="color-swatch-btn shop-color-btn" style="background:#FF5B00;" data-color="orange" title="Orange"></button>
+              <button class="color-swatch-btn shop-color-btn" style="background:#FFFFFF; border-color:#CBD5E1;" data-color="white" title="White"></button>
+              <button class="color-swatch-btn shop-color-btn" style="background:#3B443B;" data-color="olive" title="Olive"></button>
+              <button class="color-swatch-btn shop-color-btn" style="background:#8E9AA8;" data-color="gray" title="Gray"></button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Product Grid & Toolbar -->
+        <section class="shop-main-content">
+          <div class="shop-toolbar">
+            <div class="toolbar-results-count">
+              Showing <strong id="shopProductCount">12</strong> premium garments
+            </div>
+            <div class="toolbar-controls">
+              <label style="font-size:0.85rem; color:var(--color-text-muted);">Sort By:</label>
+              <select class="sort-select" id="shopSortSelect">
+                <option value="featured">Featured Drops</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Highest Rated (★ 5.0)</option>
+                <option value="newest">New Arrivals</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="products-grid" id="shopProductsGrid"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- 3. PRODUCT DETAIL VIEW (Rendered by JS) -->
+  <main id="view-product-detail" class="page-view" style="display:none;"></main>
+
+  <!-- 4. FULL CART VIEW (Rendered by JS) -->
+  <main id="view-cart-page" class="page-view" style="display:none;"></main>
+
+  <!-- 5. CHECKOUT VIEW (Rendered by JS) -->
+  <main id="view-checkout" class="page-view" style="display:none;"></main>
+
+  <!-- 6. ORDER CONFIRMATION VIEW (Rendered by JS) -->
+  <main id="view-order-confirmation" class="page-view" style="display:none;"></main>
+
+  <!-- =========================================================================
+       CART DRAWER OVERLAY
+       ========================================================================= -->
+  <div class="cart-drawer-overlay" id="cartDrawerOverlay">
+    <div class="cart-drawer">
+      <div class="cart-drawer-header">
+        <h3>Shopping Bag</h3>
+        <button class="close-drawer-btn" id="closeCartBtn">✕</button>
+      </div>
+
+      <!-- Free Shipping Progress -->
+      <div class="free-ship-progress">
+        <div class="free-ship-text" id="freeShipText">
+          Add <strong>$25.00</strong> more to unlock <strong>FREE Shipping</strong>!
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="freeShipProgressBar" style="width: 75%;"></div>
+        </div>
+      </div>
+
+      <!-- Item List Container -->
+      <div class="cart-drawer-items" id="cartDrawerItems"></div>
+
+      <!-- Drawer Footer -->
+      <div class="cart-drawer-footer">
+        <div class="cart-summary-line">
+          <span>Subtotal</span>
+          <span style="font-weight:700; color:var(--color-dark);" id="cartDrawerSubtotal">$0.00</span>
+        </div>
+        <div class="cart-summary-line" style="font-size:0.8rem;">
+          <span>Taxes & shipping calculated at checkout</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:0.6rem; margin-top:1rem;">
+          <button class="btn btn-primary btn-block btn-lg" onclick="closeCartDrawer(); navigateTo('checkout');">
+            Proceed To Checkout →
+          </button>
+          <button class="btn btn-outline-dark btn-block btn-sm" onclick="closeCartDrawer(); navigateTo('cart-page');">
+            View Full Bag
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       GLOBAL LIVE SEARCH MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="searchModal">
+    <div class="modal-box" style="max-width:600px; padding:2rem;">
+      <button class="modal-close-btn" id="searchModalClose">✕</button>
+      <h3 style="font-family:var(--font-display); font-size:1.4rem; font-weight:800; color:var(--color-dark); margin-bottom:1rem;">Search Catalog</h3>
+      <div style="position:relative; margin-bottom:1.5rem;">
+        <input type="text" id="globalSearchInput" placeholder="Search by name, category, or keyword (e.g. Polo, Hoodie, Supima)..." style="width:100%; border:2px solid var(--color-primary); padding:0.9rem 1.2rem; border-radius:var(--radius-md); font-size:1rem;" />
+      </div>
+      <div id="searchModalResults" style="max-height:360px; overflow-y:auto;">
+        <p style="text-align:center; color:var(--color-text-muted); padding:2rem 0;">Type to find garments...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       SIZE GUIDE MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="sizeGuideModal">
+    <div class="modal-box" style="max-width:680px; padding:2.5rem;">
+      <button class="modal-close-btn" onclick="document.getElementById('sizeGuideModal').classList.remove('open')">✕</button>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem;">
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:1.6rem; font-weight:800; color:var(--color-dark);">Men's Sizing Matrix</h3>
+          <p style="font-size:0.85rem; color:var(--color-text-muted);">Accurate measurements tailored for our standard & oversized drops.</p>
+        </div>
+        <div style="display:flex; background:#F1F4F9; border-radius:var(--radius-sm); padding:0.25rem;">
+          <button class="btn btn-sm active" id="sgUnitInches" style="padding:0.35rem 0.85rem; font-weight:700;">Inches</button>
+          <button class="btn btn-sm" id="sgUnitCm" style="padding:0.35rem 0.85rem; font-weight:700;">CM</button>
+        </div>
+      </div>
+
+      <table style="width:100%; border-collapse:collapse; margin-bottom:1.5rem; font-size:0.9rem;">
+        <thead>
+          <tr style="background:#F8FAFC; border-bottom:2px solid var(--color-light-border); color:var(--color-dark); font-weight:700;">
+            <th style="padding:0.75rem;">Size</th>
+            <th style="padding:0.75rem;">Chest</th>
+            <th style="padding:0.75rem;">Length</th>
+            <th style="padding:0.75rem;">Shoulder</th>
+            <th style="padding:0.75rem;">Sleeve</th>
+          </tr>
+        </thead>
+        <tbody id="sizeGuideTableBody"></tbody>
+      </table>
+
+      <div style="background:#FFF7ED; border:1px solid #FFEDD5; border-radius:var(--radius-md); padding:1rem; font-size:0.82rem; color:#9A3412;">
+        💡 <strong>Fit Recommendation:</strong> If you prefer the intentional oversized boxy street silhouette, take your standard size. For a tailored slim fit on drop shoulder pieces, size down by one.
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       QUICK VIEW MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="quickViewModal">
+    <div class="modal-box">
+      <button class="modal-close-btn" onclick="document.getElementById('quickViewModal').classList.remove('open')">✕</button>
+      <div id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo" onclick="navigateTo('home')">
+            <div style="width:30px; height:30px; background:var(--color-primary); border-radius:6px; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:900; font-size:1rem;">A</div>
+            <span class="brand-logo-text" style="color:#fff;">AURA<span>.</span></span>
+          </a>
+          <p>
+            Architectural menswear designed with premium heavyweight cottons, pre-shrunk anti-sag collars, and custom drop shoulder silhouettes.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon" title="Instagram">IG</a>
+            <a href="#" class="social-icon" title="Twitter / X">X</a>
+            <a href="#" class="social-icon" title="TikTok">TT</a>
+            <a href="#" class="social-icon" title="YouTube">YT</a>
+          </div>
+        </div>
+
+        <!-- Collections -->
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul class="footer-links">
+            <li><a href="#shop-polo" onclick="navigateTo('shop', {category: 'polo'})">Polo T-Shirts</a></li>
+            <li><a href="#shop-hoodies" onclick="navigateTo('shop', {category: 'hoodies'})">Heavy Hoodies</a></li>
+            <li><a href="#shop-roundneck" onclick="navigateTo('shop', {category: 'round-neck'})">Supima Crewnecks</a></li>
+            <li><a href="#shop-dropshoulder" onclick="navigateTo('shop', {category: 'drop-shoulder'})">Drop Shoulder Cuts</a></li>
+            <li><a href="#shop" onclick="navigateTo('shop')">New Arrivals</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Care -->
+        <div class="footer-col">
+          <h4>Client Concierge</h4>
+          <ul class="footer-links">
+            <li><a href="javascript:void(0)" onclick="openSizeGuideModal()">Size Guide Matrix</a></li>
+            <li><a href="#shop" onclick="navigateTo('shop')">Track Order</a></li>
+            <li><a href="#shop" onclick="navigateTo('shop')">Shipping & Global Delivery</a></li>
+            <li><a href="#shop" onclick="navigateTo('shop')">Returns & Exchanges</a></li>
+            <li><a href="#shop" onclick="navigateTo('shop')">Fabric Care & Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Contact -->
+        <div class="footer-col">
+          <h4>Direct Support</h4>
+          <p style="font-size:0.88rem; margin-bottom:1rem;">Have a question about sizing or drops? Reach our VIP stylists 24/7.</p>
+          <strong style="color:#fff; font-size:0.95rem; display:block; margin-bottom:0.3rem;">support@auramenswear.com</strong>
+          <span style="font-size:0.8rem; color:var(--color-text-light);">Mon - Sun: 8:00 AM - 10:00 PM EST</span>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <div>
+          © 2026 AURA MENSWEAR Inc. All Rights Reserved. Crafted for excellence.
+        </div>
+        <div class="payment-icons">
+          <span title="Visa">💳 Visa</span>
+          <span title="Mastercard">💳 Mastercard</span>
+          <span title="Apple Pay">🍏 Apple Pay</span>
+          <span title="Google Pay">G Pay</span>
+          <span title="SSL Secure">🔒 256-Bit SSL</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
